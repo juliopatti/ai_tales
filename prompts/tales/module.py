@@ -346,7 +346,7 @@ Sua tarefa é criar um TÍTULO EM PORTUGUÊS DO BRASIL que:
 - Não seja uma tradução palavra por palavra se isso ficar estranho.
 - Não invente elementos que não apareçam na história (use o resumo apenas
   como contexto de significado, não para adicionar coisas novas).
-- Evite arcaísmos desnecessários.
+- Evite arcaísmos desnecessários. Não esqueça de terminar com pontuação.
 """
 
 TITULO_SYSTEM_PROMPT = f"""

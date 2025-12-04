@@ -1,0 +1,3 @@
+parte,ordem,texto,texto_fonema,dict_fonema,n_chaves
+0,0,O Fazendeiro de Gnupar e a Vingança,O Fazendeiro de Guinupár e a Vingança,{'Gnupar': 'Guinupár'},1
+0,2,"Um fazendeiro em Gnupar, na região de Syssel Thingö, teve um sonho. Nele, uma mulher apareceu reclamando que seus filhos estavam jogando pedras em um lago próximo.","Um fazendeiro em Guinupár, na região de Sísel Tingô, teve um sonho. Nele, uma mulher apareceu reclamando que seus filhos estavam jogando pedras em um lago próximo.","{'Gnupar': 'Guinupár', 'Syssel Thingö': 'Sísel Tingô'}",2

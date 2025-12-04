@@ -6,8 +6,9 @@ from rollout_video import rollout_video_for_index
 
 # ================== CONFIGS SIMPLES ==================
 
-INDEX = 17
-MUSICA_DE_FUNDO = "sample_loc/Shadows in the Fog.mp3"
+INDEX = 12
+MUSICA_DE_FUNDO = "sample_loc/Shadows in the Fog.mp3" 
+# MUSICA_DE_FUNDO = "sample_loc/musica_fundo_35s.mp3"
 TIME_SLEEP = 0.5
 RESUME_FROM_EXISTING = False  # Não esta funcionando TRUE ainda
 

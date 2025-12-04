@@ -24,7 +24,7 @@ CONFIG_PATH = CHECKPOINT_DIR / "config.json"
 
 REF_AUDIOS: Dict[str, Path] = {
     "gabriela": PROJECT_DIR / "sample_loc" / "sample_gabriela.webm",
-    "colab": PROJECT_DIR / "sample_loc" / "sample_colab.wav",
+    "julio": PROJECT_DIR / "sample_loc" / "sample_julio.webm",
 }
 
 
@@ -54,16 +54,16 @@ def escolher_voz(canal: str, sexo_canal: str | float) -> str | None:
       - canal == 'pausa_fala'  -> None  (gera silêncio)
       - canal == 'titulo'      -> 'gabriela'
       - sexo_canal == 'F'      -> 'gabriela'
-      - demais                 -> 'colab'
+      - demais                 -> 'julio'
     """
     if canal == "pausa_fala":
         return None
     if canal == "titulo":
-        return "colab"
+        return "gabriela"
     if isinstance(sexo_canal, str) and sexo_canal.strip().upper() == "F":
         return "gabriela"
     if isinstance(sexo_canal, str) and sexo_canal.strip().upper() == "M":
-        return "colab"
+        return "julio"
     return "gabriela"
 
 

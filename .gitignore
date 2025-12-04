@@ -4,7 +4,6 @@
 venv
 venv2
 data
-results
 sample_backup
 XTTS-CML-TTS-ptbr-checkpoints
 coqui-ai-TTS/
