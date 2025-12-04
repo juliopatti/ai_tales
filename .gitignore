@@ -1,0 +1,21 @@
+.env
+.venv
+.venv2
+venv
+venv2
+data
+results
+sample_backup
+XTTS-CML-TTS-ptbr-checkpoints
+coqui-ai-TTS/
+coqui-ai-TTS
+/coqui-ai-TTS/
+__pycache__
+audio_venv
+audio.ipynb
+video.ipynb
+video copy.ipynb
+test copy 2.ipynb
+test copy.ipynb
+test.ipynb
+how_env.txt

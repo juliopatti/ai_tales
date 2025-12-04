@@ -1,0 +1,14 @@
+# básico de notebook / análise
+pandas==2.3.2
+ipykernel==6.30.1
+
+# áudio / datasets / utilitários
+torchcodec==0.1.0
+soundfile==0.12.1
+datasets==3.1.0
+ffmpeg-python==0.2.0
+huggingface_hub==0.26.2
+tqdm==4.66.5
+python-dotenv==1.2.1
+langchain-core==1.1.0
+langchain-google-genai==3.0.0
